@@ -1,0 +1,223 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&display=swap');
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    font-family: Roboto, sans-serif;
+    margin: 0;
+    font-size: 24px;
+    display: flex;
+    flex-direction: column;
+}
+
+.first-page{
+    display: flex;
+    flex-direction: column;
+    background-color: #EFECE3;
+    /* gap: 300px; */
+    height: 850px;
+}
+
+.header{
+    display: flex;
+    justify-content: space-around;
+}
+
+.left{
+    margin-top: 16px;
+    display: flex;
+    align-items: center;
+}
+
+ul{
+    list-style-type: none;
+    display: flex;
+    gap: 64px;
+    padding: 0;
+}
+
+a{
+    text-decoration: none;
+}
+
+.first-page-body{
+    display: flex;
+    /* align-items: center; */
+    justify-content: center;
+    margin-top: 120px;
+    gap: 120px;
+}
+
+.hero{
+    margin: 16px;
+    padding: 0 24px;
+    padding-left: 64px;
+}
+
+.hero .main-text{
+    font-size: 54px;
+    font-weight: 900;
+    width: 500px;
+    margin-bottom: 16px;
+    margin-top: 48px;
+    font-style: italic;
+    /* text-align: center; */
+    /* padding: 8px 32px; */
+}
+
+.hero .secondary-text{
+    font-size: 24px;
+    max-width: 500px;
+    margin-bottom: 10px;
+    font-family: "Kalam", cursive;
+}
+
+.placeholder{
+    width: fit-content;
+}
+
+button{
+    cursor: pointer;
+    /* padding: 8px 16px; */
+    border-radius: 12px;
+}
+
+button.signup{
+    box-sizing: content-box;
+    background: royalblue;
+    color: #D2DAFF;
+    border: 1px solid #AAC4FF;
+    width: 100px;
+    height: 40px;
+    font-size: 18px;
+    font-weight: 600;
+    margin-top: 32px;   
+}
+
+.second-page{
+    text-align: center;
+    background: #AAC4FF;
+    height: 800px;
+}
+
+.paintings{
+    margin-top: 64px;
+    margin-bottom: 64px;
+    font-size: 36px;
+    font-weight: 900px;
+    text-transform: uppercase;
+    font-style: italic;
+}
+
+.container{
+    display: flex;
+    /* text-align: center; */
+    /* flex-wrap: wrap; */
+}
+
+.info{
+    width: 600px;
+}
+
+.info img{
+    width: 300px;
+    height: 360px;
+    border: 6px solid #D2DAFF;
+    border-radius: 8px;
+}
+
+.text{
+    font-size: 20px;
+    margin: 10px;
+    padding: 16px 16px;
+}
+
+.third-page{
+    height: 700px;
+    background: #D2DAFF;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.quote{
+    font-family: "Kalam", cursive;
+    font-size: 48px;
+    width: 900px;
+}
+
+.credit{
+    font-size: 32px;
+    margin-top: 64px;
+    font-style: italic;
+    font-weight: 700;
+}
+
+.fourth-page{
+    height: 650px;
+    background: #EEF1FF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.fourth-page .box{
+    display: flex;
+    justify-content: space-between;
+    border: 2px solid;
+    /* padding-right: 8px 16px; */
+    border-radius: 32px;
+    width: 1200px;
+    height: 200px;
+    background: #617cf3;
+    color: white;
+    margin: 0;
+}
+.fourth-page .text{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 24px;
+    padding-left: 8px 16px;
+    width: 700px;
+    /* text-align: center; */
+}
+
+.second-btn{
+    font-size: 18px;
+    width: 150px;
+    height: 50px;
+    background: #617cf3;
+    border: 3px solid white;
+    color: white;
+    margin-top: 70px;
+    margin-right: 140px;
+}
+
+.action{
+    font-size: 32px;
+    margin: 0;
+    margin-left: -205px;
+    margin-bottom: 10px;
+}
+
+.click{
+    margin: 0;
+}
+
+.footer{
+    height: 100px;
+    background: #5a5ccf;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #D2DAFF;
+    font-size: 32px;
+    font-weight: 900px;
+    font-style: italic;
+}
